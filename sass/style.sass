@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap')
+
+@mixin headingX
+    font-weight: 700
+    font-style: bold
+    font-size: 85px
+    line-height: 85px
+    letter-spacing: -2.5px
+
+@mixin headingL
+    font-weight: 700
+    font-style: bold
+    font-size: 48px
+    line-height: 56px
+    letter-spacing: -1.5px
+
+@mixin headingM
+    font-weight: 700
+    font-size: 24px
+    line-height: 32px
+
+@mixin body
+    font-weight: 500
+    font-style: medium
+    font-size: 18px
+    line-height: 28px
+    color: rgba(217, 217, 217, 1)
+
+@mixin contactMe
+    font-weight: 700
+    font-size: 16px
+    line-height: 26px
+    letter-spacing: 2.29px
+    text-transform: uppercase
+    color: rgba(255, 255, 255, 1)
+
+@mixin Buttons
+    width: 156px
+    height: 38px
+    text-decoration: none
+    display: flex
+    justify-content: center
+    align-items: flex-start
+    background-color: #ffffff00
+    border-top: none
+    border-left: none
+    border-right: none
+    border-bottom: 2px solid rgba(78, 225, 160, 1)
+    font-family: "Space Grotesk"
+    font-weight: 700
+    font-size: 16px
+    line-height: 26px
+    letter-spacing: 2.29px
+    color: rgba(255, 255, 255, 1)
+    text-transform: uppercase
+    cursor: pointer
+
+body
+    margin: 0
+    font-family: "Space Grotesk"
+    background-color: #151515
+    color: white
+    background-image: url(/img/homeLeftBacground.png), url(/img/homeRightBacground.png)
+    background-repeat: no-repeat, no-repeat
+    background-position: left 133px, right 1077px
+    .home
+        max-width: 1160px
+        margin: 0 auto
+        padding: 39px 30px 0 30px
+        padding-top: 39px
+        margin-bottom: 139px
+        &-headerHome
+            &-header
+                display: flex
+                justify-content: space-between
+                align-items: center
+                padding-right: 89px
+                h1
+                    font-weight: 700
+                    font-size: 32px
+                    line-height: 32px
+                    letter-spacing: -0.44px
+                ul
+                    width: 192.49px
+                    height: 25px
+                    display: flex
+                    justify-content: space-between
+                    align-items: center
+                    list-style: none
+                    li
+                        a
+                            svg
+                                &:hover path
+                                    fill: rgba(78, 225, 160, 1)
+            &-adam
+                display: flex
+                justify-content: space-between
+                align-items: center
+                &-text
+                    margin-top: -180px
+                    h2
+                        @include headingX
+                        span
+                            border-bottom: 5px solid rgba(78, 225, 160, 1)
+                    p
+                        width: 445px
+                        @include body
+                        margin-bottom: 66px
+                        color: rgba(217, 217, 217, 1)
+                    a
+                        @include Buttons
+                        &:hover
+                            color: rgba(78, 225, 160, 1)
+                &-adminImg
+                    width: 445px
+                    height: 720px
+                    background-color: #242424
+                    display: flex
+                    justify-content: center
+                    align-items: flex-end
+                    transform: translateY(-60px)
+                    z-index: -1
+                    img
+                        width: 445px
+                        height: 618px
+                        object-fit: cover
+        &-skills
+            display: flex
+            justify-content: space-between
+            flex-wrap: wrap
+            row-gap: 58px
+            margin-bottom: 150px
+            &-item
+                width: 345px
+                height: 98px
+                h3
+                    font-weight: 700
+                    font-style: bold
+                    font-size: 48px
+                    line-height: 56px
+                    letter-spacing: -1.5px
+                    margin-bottom: 14px
+                    text-transform: capitalize
+                p
+                    @include body
+                    text-transform: capitalize
+        &-projects
+            &-projectsText
+                display: flex
+                justify-content: space-between
+                align-items: center
+                h2
+                    @include headingX
+                a
+                    @include Buttons
+                    &:hover
+                        color: rgba(78, 225, 160, 1)
+            &-projectsImages
+                display: flex
+                justify-content: space-between
+                flex-wrap: wrap
+                row-gap: 69px
+                &-projectCard
+                    width: 540px
+                    height: 487px
+                    display: flex
+                    flex-direction: column
+                    justify-content: space-between
+                    &-imgHover
+                        a
+                            display: block
+                            img
+                                width: 540px
+                                height: 400px
+                                object-fit: cover
+                                transition: 0.3s ease
+                        &-imgHoverButton
+                            height: 124px
+                            display: flex
+                            flex-direction: column
+                            justify-content: space-between
+                            opacity: 0
+                            transition: 0.3s ease
+                            transform: translateX(200px) translateY(-250px)
+                            position: absolute
+                            a
+                                @include Buttons
+                                &:hover
+                                    color: rgba(78, 225, 160, 1)
+                        &:hover img
+                            opacity: 0.2
+                        &:hover .buttonHover
+                            opacity: 1
+                    h3
+                        @include headingM
+                        font-style: bold
+                        text-transform: uppercase
+                        margin: 0
+                    p
+                        @include body
+                        margin: 0
+                        text-transform: uppercase
+                    &-projectButtonTablet
+                        display: none
+                        button
+                            @include Buttons
+                            &:hover
+                                color: rgba(78, 225, 160, 1)
+
+    .footer
+        padding: 84px 30px 92px 30px
+        background-color: rgba(36, 36, 36, 1)
+        background-image: url(/img/footerBacground.png)
+        background-repeat: no-repeat
+        background-position: left 327px
+        &-blog
+            max-width: 1160px
+            margin: 0 auto
+            &-contact
+                display: flex
+                justify-content: space-between
+                &-contactText
+                    display: flex
+                    flex-direction: column
+                    row-gap: 36px
+                    h2
+                        @include headingX
+                        margin: 0
+                    p
+                        width: 445px
+                        @include body
+                        color: rgba(217, 217, 217, 1)
+                        margin: 0
+                &-contactInputs
+                    display: flex
+                    flex-direction: column
+                    align-items: flex-end
+                    row-gap: 32px
+                    margin-bottom: 92px
+                    input
+                        width: 445px
+                        padding-left: 24px
+                        padding-bottom: 16px
+                        background-color: #ffffff00
+                        outline: none
+                        border-top: none
+                        border-left: none
+                        border-right: none
+                        border-bottom: 1px solid rgba(255, 255, 255, 1)
+                        color: rgba(255, 255, 255, 1)
+                        &::placeholder
+                            color: rgba(255, 255, 255, 1)
+                            font-weight: 500
+                            font-size: 16px
+                            line-height: 26px
+                            letter-spacing: -0.22px
+                            text-transform: uppercase
+                            opacity: 50%
+                        &:hover
+                            border-bottom: 1px solid rgba(78, 225, 160, 1)
+                    textarea
+                        width: 445px
+                        padding-left: 24px
+                        padding-bottom: 81px
+                        background-color: #ffffff00
+                        outline: none
+                        resize: none
+                        border-top: none
+                        border-left: none
+                        border-right: none
+                        border-bottom: 1px solid rgba(255, 255, 255, 1)
+                        color: rgba(255, 255, 255, 1)
+                        &::placeholder
+                            color: rgba(255, 255, 255, 1)
+                            font-weight: 500
+                            font-size: 16px
+                            line-height: 26px
+                            letter-spacing: -0.22px
+                            text-transform: uppercase
+                            opacity: 50%
+                        &:hover
+                            border-bottom: 1px solid rgba(78, 225, 160, 1)
+                    button
+                        @include Buttons
+                        &:hover
+                            color: rgba(78, 225, 160, 1)
+
+            &-footerIcons
+                display: flex
+                justify-content: space-between
+                align-items: center
+                h3
+                    font-weight: 700
+                    font-size: 32px
+                    line-height: 32px
+                    letter-spacing: -0.44px
+                ul
+                    width: 192.49px
+                    height: 25px
+                    display: flex
+                    justify-content: space-between
+                    align-items: center
+                    list-style: none
+                    li
+                        a
+                            svg
+                                &:hover path
+                                    fill: rgba(78, 225, 160, 1)

@@ -1,0 +1,437 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+body {
+  margin: 0;
+  font-family: "Space Grotesk";
+  background-color: #151515;
+  color: white;
+  background-image: url(/img/homeLeftBacground.png), url(/img/homeRightBacground.png);
+  background-repeat: no-repeat, no-repeat;
+  background-position: left 133px, right 1077px;
+}
+body .home {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 39px 30px 0 30px;
+  padding-top: 39px;
+  margin-bottom: 139px;
+}
+body .home-headerHome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 89px;
+}
+body .home-headerHome-header h1 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: -0.44px;
+}
+body .home-headerHome-header ul {
+  width: 192.49px;
+  height: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+}
+body .home-headerHome-header ul li a svg:hover path {
+  fill: rgb(78, 225, 160);
+}
+body .home-headerHome-adam {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .home-headerHome-adam-text {
+  margin-top: -180px;
+}
+body .home-headerHome-adam-text h2 {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 85px;
+  line-height: 85px;
+  letter-spacing: -2.5px;
+}
+body .home-headerHome-adam-text h2 span {
+  border-bottom: 5px solid rgb(78, 225, 160);
+}
+body .home-headerHome-adam-text p {
+  width: 445px;
+  font-weight: 500;
+  font-style: medium;
+  font-size: 18px;
+  line-height: 28px;
+  color: rgb(217, 217, 217);
+  margin-bottom: 66px;
+  color: rgb(217, 217, 217);
+}
+body .home-headerHome-adam-text a {
+  width: 156px;
+  height: 38px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid rgb(78, 225, 160);
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 2.29px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+body .home-headerHome-adam-text a:hover {
+  color: rgb(78, 225, 160);
+}
+body .home-headerHome-adam-adminImg {
+  width: 445px;
+  height: 720px;
+  background-color: #242424;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  transform: translateY(-60px);
+  z-index: -1;
+}
+body .home-headerHome-adam-adminImg img {
+  width: 445px;
+  height: 618px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body .home-skills {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 58px;
+  margin-bottom: 150px;
+}
+body .home-skills-item {
+  width: 345px;
+  height: 98px;
+}
+body .home-skills-item h3 {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: -1.5px;
+  margin-bottom: 14px;
+  text-transform: capitalize;
+}
+body .home-skills-item p {
+  font-weight: 500;
+  font-style: medium;
+  font-size: 18px;
+  line-height: 28px;
+  color: rgb(217, 217, 217);
+  text-transform: capitalize;
+}
+body .home-projects-projectsText {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .home-projects-projectsText h2 {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 85px;
+  line-height: 85px;
+  letter-spacing: -2.5px;
+}
+body .home-projects-projectsText a {
+  width: 156px;
+  height: 38px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid rgb(78, 225, 160);
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 2.29px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+body .home-projects-projectsText a:hover {
+  color: rgb(78, 225, 160);
+}
+body .home-projects-projectsImages {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 69px;
+}
+body .home-projects-projectsImages-projectCard {
+  width: 540px;
+  height: 487px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+body .home-projects-projectsImages-projectCard-imgHover a {
+  display: block;
+}
+body .home-projects-projectsImages-projectCard-imgHover a img {
+  width: 540px;
+  height: 400px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.3s ease;
+}
+body .home-projects-projectsImages-projectCard-imgHover-imgHoverButton {
+  height: 124px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  opacity: 0;
+  transition: 0.3s ease;
+  transform: translateX(200px) translateY(-250px);
+  position: absolute;
+}
+body .home-projects-projectsImages-projectCard-imgHover-imgHoverButton a {
+  width: 156px;
+  height: 38px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid rgb(78, 225, 160);
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 2.29px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+body .home-projects-projectsImages-projectCard-imgHover-imgHoverButton a:hover {
+  color: rgb(78, 225, 160);
+}
+body .home-projects-projectsImages-projectCard-imgHover:hover img {
+  opacity: 0.2;
+}
+body .home-projects-projectsImages-projectCard-imgHover:hover .buttonHover {
+  opacity: 1;
+}
+body .home-projects-projectsImages-projectCard h3 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  font-style: bold;
+  text-transform: uppercase;
+  margin: 0;
+}
+body .home-projects-projectsImages-projectCard p {
+  font-weight: 500;
+  font-style: medium;
+  font-size: 18px;
+  line-height: 28px;
+  color: rgb(217, 217, 217);
+  margin: 0;
+  text-transform: uppercase;
+}
+body .home-projects-projectsImages-projectCard-projectButtonTablet {
+  display: none;
+}
+body .home-projects-projectsImages-projectCard-projectButtonTablet button {
+  width: 156px;
+  height: 38px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid rgb(78, 225, 160);
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 2.29px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+body .home-projects-projectsImages-projectCard-projectButtonTablet button:hover {
+  color: rgb(78, 225, 160);
+}
+body .footer {
+  padding: 84px 30px 92px 30px;
+  background-color: rgb(36, 36, 36);
+  background-image: url(/img/footerBacground.png);
+  background-repeat: no-repeat;
+  background-position: left 327px;
+}
+body .footer-blog {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+body .footer-blog-contact {
+  display: flex;
+  justify-content: space-between;
+}
+body .footer-blog-contact-contactText {
+  display: flex;
+  flex-direction: column;
+  row-gap: 36px;
+}
+body .footer-blog-contact-contactText h2 {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 85px;
+  line-height: 85px;
+  letter-spacing: -2.5px;
+  margin: 0;
+}
+body .footer-blog-contact-contactText p {
+  width: 445px;
+  font-weight: 500;
+  font-style: medium;
+  font-size: 18px;
+  line-height: 28px;
+  color: rgb(217, 217, 217);
+  color: rgb(217, 217, 217);
+  margin: 0;
+}
+body .footer-blog-contact-contactInputs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  row-gap: 32px;
+  margin-bottom: 92px;
+}
+body .footer-blog-contact-contactInputs input {
+  width: 445px;
+  padding-left: 24px;
+  padding-bottom: 16px;
+  background-color: rgba(255, 255, 255, 0);
+  outline: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+}
+body .footer-blog-contact-contactInputs input::-moz-placeholder {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.22px;
+  text-transform: uppercase;
+  opacity: 50%;
+}
+body .footer-blog-contact-contactInputs input::placeholder {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.22px;
+  text-transform: uppercase;
+  opacity: 50%;
+}
+body .footer-blog-contact-contactInputs input:hover {
+  border-bottom: 1px solid rgb(78, 225, 160);
+}
+body .footer-blog-contact-contactInputs textarea {
+  width: 445px;
+  padding-left: 24px;
+  padding-bottom: 81px;
+  background-color: rgba(255, 255, 255, 0);
+  outline: none;
+  resize: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+}
+body .footer-blog-contact-contactInputs textarea::-moz-placeholder {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.22px;
+  text-transform: uppercase;
+  opacity: 50%;
+}
+body .footer-blog-contact-contactInputs textarea::placeholder {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: -0.22px;
+  text-transform: uppercase;
+  opacity: 50%;
+}
+body .footer-blog-contact-contactInputs textarea:hover {
+  border-bottom: 1px solid rgb(78, 225, 160);
+}
+body .footer-blog-contact-contactInputs button {
+  width: 156px;
+  height: 38px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 2px solid rgb(78, 225, 160);
+  font-family: "Space Grotesk";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 2.29px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+body .footer-blog-contact-contactInputs button:hover {
+  color: rgb(78, 225, 160);
+}
+body .footer-blog-footerIcons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .footer-blog-footerIcons h3 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: -0.44px;
+}
+body .footer-blog-footerIcons ul {
+  width: 192.49px;
+  height: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+}
+body .footer-blog-footerIcons ul li a svg:hover path {
+  fill: rgb(78, 225, 160);
+}/*# sourceMappingURL=style.css.map */

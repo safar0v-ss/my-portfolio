@@ -1,0 +1,254 @@
+@media (max-width: 1180px) {
+  body .home {
+    max-width: 708px;
+    padding-top: 30px;
+  }
+  body .home-headerHome-header {
+    padding-right: 0;
+  }
+  body .home-headerHome-adam-text h2 {
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: -2.05px;
+  }
+  body .home-headerHome-adam-adminImg {
+    width: 322px;
+    height: 600px;
+    transform: translateY(-114px) translateX(-32px);
+  }
+  body .home-headerHome-adam-adminImg img {
+    width: 322px;
+    height: 416px;
+  }
+  body .home-projects-projectsText h2 {
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: -2.05px;
+  }
+  body .home-projects-projectsImages {
+    -moz-column-gap: 24px;
+         column-gap: 24px;
+  }
+  body .home-projects-projectsImages-projectCard {
+    width: 342px;
+    height: 398px;
+  }
+  body .home-projects-projectsImages-projectCard-imgHover a img {
+    width: 342px;
+    height: 253px;
+  }
+  body .home-projects-projectsImages-projectCard-imgHover-imgHoverButton {
+    display: none;
+  }
+  body .home-projects-projectsImages-projectCard-projectButtonTablet {
+    display: flex;
+    -moz-column-gap: 30px;
+         column-gap: 30px;
+  }
+  body .footer-blog {
+    max-width: 708px;
+  }
+  body .footer-blog-contact {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 48px;
+  }
+  body .footer-blog-contact-contactText {
+    text-align: center;
+    justify-content: center;
+  }
+  body .footer-blog-contact-contactText h2 {
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: -2.05px;
+  }
+}
+@media (max-width: 767px) {
+  body .home {
+    max-width: 343px;
+    padding-top: 0;
+  }
+  body .home-headerHome-header {
+    width: auto;
+    height: 72px;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 0;
+  }
+  body .home-headerHome-header h1 {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: -0.33px;
+    margin: 0;
+    margin-top: 30px;
+  }
+  body .home-headerHome-header ul {
+    width: 154px;
+    height: 20px;
+    margin-left: -40px;
+  }
+  body .home-headerHome-header ul li a svg {
+    width: 19px;
+    height: 19px;
+  }
+  body .home-headerHome-adam {
+    margin-bottom: 40px;
+    flex-direction: column-reverse;
+  }
+  body .home-headerHome-adam-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -50px;
+  }
+  body .home-headerHome-adam-text h2 {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -1.14px;
+    text-align: center;
+  }
+  body .home-headerHome-adam-text p {
+    width: auto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+  }
+  body .home-headerHome-adam-adminImg {
+    width: 174px;
+    height: 383px;
+    transform: translateY(-74px) translateX(0px);
+    background: linear-gradient(to bottom, rgba(36, 36, 36, 0), rgb(36, 36, 36));
+  }
+  body .home-headerHome-adam-adminImg img {
+    width: 174px;
+    height: 222px;
+  }
+  body .home-skills {
+    margin-top: 30px;
+  }
+  body .home-skills-item {
+    width: 100%;
+    height: 67px;
+  }
+  body .home-skills-item h3 {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: -1px;
+    text-align: center;
+    margin: 0;
+  }
+  body .home-skills-item p {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    margin: 0;
+  }
+  body .home-projects-projectsText h2 {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -1.14px;
+    text-align: center;
+  }
+  body .footer-blog {
+    max-width: 343px;
+  }
+  body .footer-blog-contact-contactText h2 {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -1.14px;
+    text-align: center;
+  }
+  body .footer-blog-contact-contactText p {
+    width: auto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+  }
+  body .footer-blog-contact-contactInputs input {
+    width: 315px;
+  }
+  body .footer-blog-contact-contactInputs textarea {
+    width: 315px;
+  }
+  body .footer-blog-footerIcons {
+    flex-direction: column;
+  }
+  body .footer-blog-footerIcons ul {
+    margin-left: -40px;
+  }
+}
+@media (max-width: 415px) {
+  body .home {
+    max-width: 302px;
+  }
+  body .home-headerHome-adam-text button {
+    width: 110px;
+    height: 33px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 1px;
+  }
+  body .home-projects-projectsText button {
+    width: 110px;
+    height: 33px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 1px;
+  }
+  body .home-projects-projectsImages-projectCard {
+    width: 100%;
+    height: 318px;
+  }
+  body .home-projects-projectsImages-projectCard-imgHover a img {
+    width: 100%;
+    height: 203px;
+  }
+  body .home-projects-projectsImages-projectCard-projectButtonTablet button {
+    width: 110px;
+    height: 33px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 1px;
+  }
+  body .footer-blog-contact-contactInputs button {
+    width: 110px;
+    height: 33px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    font-size: 11px;
+  }
+  body .footer-blog {
+    max-width: 302px;
+  }
+  body .footer-blog-contact-contactInputs input {
+    width: 230px;
+  }
+  body .footer-blog-contact-contactInputs textarea {
+    width: 230px;
+  }
+}
+@media (max-width: 366px) {
+  body .home-projects-projectsText {
+    flex-direction: column;
+    margin-bottom: 30px;
+  }
+}/*# sourceMappingURL=media.css.map */
